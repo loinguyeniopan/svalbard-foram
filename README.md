@@ -16,7 +16,7 @@ The scripts retain the original author workflow and cover the downstream analyse
 
 ## Repository contents
 
-The `r-script/` directory contains the original analysis and plotting scripts. Scripts that correspond directly to main-paper figures use the figure number:
+The `analysis-plotting/` directory contains the original analysis and plotting scripts. Scripts that correspond directly to main-paper figures use the figure number:
 
 - `01_station_map.R` — Figure 1, sampling-station map.
 - `03_rarefaction_curves.R` — Figure 3, rarefaction curves.
