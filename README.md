@@ -51,3 +51,7 @@ This repository contains analysis code only. Raw sequencing reads are available 
 ## Scope
 
 Raw-read processing and ASV curation were performed in the SLIM pipeline. This repository focuses on the final curated ASV tables and the downstream analyses presented in the paper.
+
+## License
+
+This repository is licensed under the [GNU Affero General Public License v3.0](LICENSE).
