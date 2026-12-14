@@ -13,4 +13,4 @@ The code deposit is aligned to the post-curation statistical analyses in Nguyen 
 
 The published workflow used DADA2 for quality filtering, dereplication, ASV inference, read merging, and chimera removal, followed by LULU curation. The original repository does not contain the FASTQ manifest, trimming/quality profiles, DADA2 parameter values, LULU match list, or final curation thresholds required to reproduce that stage faithfully. Those preprocessing scripts should be added only with the original run inputs and parameters; this deposit does not substitute invented values.
 
-The paper reports 1,384 retained ASVs after curation (1,354 sieved and 1,053 unsieved) and 5,483,500 retained reads. Check these totals against the deposited input tables before releasing the repository.
+The paper reports 1,384 retained ASVs after curation (1,354 sieved and 1,053 unsieved) and 5,483,500 retained reads. Check these totals against the input tables obtained from the published study before running the code.
