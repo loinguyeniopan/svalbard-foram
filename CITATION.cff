@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Code for: Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Ngoc-Loi
+  - family-names: Pawłowska
+    given-names: Joanna
+  - family-names: Barrenechea Angeles
+    given-names: Inès
+  - family-names: Zajaczkowski
+    given-names: Marek
+  - family-names: Pawłowski
+    given-names: Jan
+preferred-citation:
+  type: article
+  title: "Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard"
+  doi: 10.1111/gbi.12530
+  journal: Geobiology
+  year: 2023
