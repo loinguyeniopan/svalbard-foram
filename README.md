@@ -34,4 +34,4 @@ This repository contains analysis code only. Raw sequencing reads are available 
 
 ## Scope
 
-The raw-read processing stage used DADA2 followed by LULU curation. Those steps are not included here because the original repository does not provide the corresponding FASTQ manifest, trimming parameters, quality profiles, or LULU match list. This repository therefore focuses on the final curated ASV tables and the downstream analyses presented in the paper.
+Raw-read processing and ASV curation were performed in the SLIM pipeline. This repository focuses on the final curated ASV tables and the downstream analyses presented in the paper.
