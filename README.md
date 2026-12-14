@@ -32,6 +32,8 @@ BiocManager::install("mixOmics")
 
 This repository contains analysis code only. Raw sequencing reads are available from NCBI SRA BioProject `PRJNA768352`; supporting data and study details are available with the original article.
 
+To run the scripts locally, create a `data/raw/` directory containing `asv_counts_sieved.csv`, `asv_counts_unsieved.csv`, and `sample_metadata.csv`. The two count tables must have samples in rows and ASVs in columns; metadata must use the same sample identifiers and include `method`, `site`, `depth`, bottom/surface salinity, temperature, and turbidity.
+
 ## Scope
 
 Raw-read processing and ASV curation were performed in the SLIM pipeline. This repository focuses on the final curated ASV tables and the downstream analyses presented in the paper.

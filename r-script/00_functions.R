@@ -1,5 +1,11 @@
 # Common functions for the Svalbard community-analysis code deposit.
 
+fractions <- c("sieved", "unsieved")
+environmental_variables <- c(
+  "depth", "bottom_salinity", "surface_temperature", "surface_salinity",
+  "bottom_temperature", "bottom_turbidity", "surface_turbidity"
+)
+
 load_packages <- function(packages) {
   missing <- packages[!vapply(packages, requireNamespace, logical(1), quietly = TRUE)]
   if (length(missing)) {

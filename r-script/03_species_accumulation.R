@@ -3,7 +3,7 @@ load_packages("vegan")
 make_dirs()
 
 # Figure S2: 1,000 random permutations for each fraction, as described in the paper.
-for (method in c("sieved", "unsieved")) {
+for (method in fractions) {
   counts <- read_counts(file.path("data/processed", paste0("asv_counts_", method, ".csv")))
   set.seed(123)
   curve <- vegan::specaccum(counts, method = "random", permutations = 1000)

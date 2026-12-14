@@ -1,5 +1,6 @@
 # Run from the repository root after placing data in data/raw/.
-for (script in sprintf("%02d_%s.R", 1:7, c(
-  "validate_input", "transform_counts", "alpha_diversity", "species_accumulation",
-  "nmds", "permanova_envfit", "spls"
-))) source(file.path("r-script", script))
+scripts <- c(
+  "01_validate_input.R", "02_alpha_diversity.R", "03_species_accumulation.R",
+  "04_nmds.R", "05_permanova_envfit.R", "06_spls.R"
+)
+for (script in scripts) source(file.path("r-script", script))

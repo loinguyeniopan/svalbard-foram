@@ -16,10 +16,6 @@ permanova <- vegan::adonis2(bray ~ method * site * depth, data = metadata, permu
 write.csv(as.data.frame(permanova), "results/tables/table_s6_permanova.csv")
 
 # Table S7: environmental vectors fitted to the paper's NMDS configuration.
-environmental_variables <- c(
-  "depth", "bottom_salinity", "surface_temperature", "surface_salinity",
-  "bottom_temperature", "bottom_turbidity", "surface_turbidity"
-)
 missing <- setdiff(environmental_variables, names(metadata))
 if (length(missing)) stop("Missing environmental variables: ", paste(missing, collapse = ", "), call. = FALSE)
 nmds <- readRDS("results/tables/nmds_model.rds")

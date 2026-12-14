@@ -3,13 +3,8 @@ load_packages("mixOmics")
 make_dirs()
 
 metadata <- read.csv("data/processed/sample_metadata_validated.csv", row.names = 1, check.names = FALSE)
-environmental_variables <- c(
-  "depth", "bottom_salinity", "surface_temperature", "surface_salinity",
-  "bottom_temperature", "bottom_turbidity", "surface_turbidity"
-)
-
 # Table S8: fit each fraction separately against the seven reported environmental variables.
-for (method in c("sieved", "unsieved")) {
+for (method in fractions) {
   counts <- read_counts(file.path("data/processed", paste0("asv_counts_", method, ".csv")))
   env <- metadata[rownames(counts), environmental_variables, drop = FALSE]
   if (anyNA(env)) stop("Environmental data contain missing values for ", method, ".", call. = FALSE)
