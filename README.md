@@ -6,7 +6,7 @@ This repository contains the R scripts used for the post-curation community anal
 
 The study used sedimentary-DNA metabarcoding to investigate benthic foraminiferal communities from 15 stations across five Svalbard localities: Isfjorden, Wijdefjorden, Rijpfjorden, Nordaustlandet, and Edgeøya. It compares sieved and unsieved sediment fractions and examines how community composition relates to sampling site, depth, and environmental conditions.
 
-The scripts in this repository cover the downstream analyses reported in the paper:
+The scripts retain the original author workflow and cover the downstream analyses reported in the paper:
 
 - input validation and count-table transformation;
 - alpha diversity and species-accumulation analysis;
@@ -16,11 +16,11 @@ The scripts in this repository cover the downstream analyses reported in the pap
 
 ## Repository contents
 
-The `r-script/` directory contains numbered R scripts intended to be run in sequence. Shared helper functions are stored in `00_functions.R`.
+The `r-script/` directory contains the original analysis and plotting scripts. They are organized by analysis task rather than as a single automated pipeline.
 
 ## Requirements
 
-The scripts were prepared for R 4.3 or later and require `vegan`, `ggplot2`, `ggrepel`, and `mixOmics`.
+Package requirements vary by script and are declared at the top of each file. Core packages include `vegan`, `ggplot2`, `ggrepel`, `mixOmics`, `metagenomeSeq`, `phyloseq`, and `iNEXT`.
 
 ```r
 install.packages(c("vegan", "ggplot2", "ggrepel"))
@@ -31,8 +31,6 @@ BiocManager::install("mixOmics")
 ## Data availability
 
 This repository contains analysis code only. Raw sequencing reads are available from NCBI SRA BioProject `PRJNA768352`; supporting data and study details are available with the original article.
-
-To run the scripts locally, create a `data/raw/` directory containing `asv_counts_sieved.csv`, `asv_counts_unsieved.csv`, and `sample_metadata.csv`. The two count tables must have samples in rows and ASVs in columns; metadata must use the same sample identifiers and include `method`, `site`, `depth`, bottom/surface salinity, temperature, and turbidity.
 
 ## Scope
 
