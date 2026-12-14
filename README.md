@@ -1,12 +1,26 @@
-# Analysis r-script for the Svalbard study
+# R scripts for the Svalbard foraminifera metabarcoding study
 
-This repository is a code deposit accompanying Nguyen et al. (2023), *Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard*, **Geobiology** 21, 133–150, https://doi.org/10.1111/gbi.12530.
+This repository contains the R scripts used for the post-curation community analyses in Nguyen et al. (2023), *Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard*, **Geobiology**, 21, 133–150. [https://doi.org/10.1111/gbi.12530](https://doi.org/10.1111/gbi.12530)
 
-The code reproduces the post-curation analyses reported in the paper: alpha diversity, species accumulation, Bray–Curtis NMDS, PERMANOVA, envfit, and sPLS. The associated raw sequencing reads are available through SRA BioProject `PRJNA768352`; supporting data are provided with the original article.
+## About
 
-## Reproducibility
+The study used sedimentary-DNA metabarcoding to investigate benthic foraminiferal communities from 15 stations across five Svalbard localities: Isfjorden, Wijdefjorden, Rijpfjorden, Nordaustlandet, and Edgeøya. It compares sieved and unsieved sediment fractions and examines how community composition relates to sampling site, depth, and environmental conditions.
 
-Use R 4.3 or later. Install dependencies once before running the analysis:
+The scripts in this repository cover the downstream analyses reported in the paper:
+
+- input validation and count-table transformation;
+- alpha diversity and species-accumulation analysis;
+- Bray–Curtis non-metric multidimensional scaling (NMDS);
+- PERMANOVA and environmental-vector fitting (`envfit`); and
+- sparse partial least-squares regression (sPLS).
+
+## Repository contents
+
+The `r-script/` directory contains numbered R scripts intended to be run in sequence. Shared helper functions are stored in `00_functions.R`.
+
+## Requirements
+
+The scripts were prepared for R 4.3 or later and require `vegan`, `ggplot2`, `ggrepel`, and `mixOmics`.
 
 ```r
 install.packages(c("vegan", "ggplot2", "ggrepel"))
@@ -14,14 +28,10 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocMana
 BiocManager::install("mixOmics")
 ```
 
-## Repository layout
+## Data availability
 
-- `r-script/`: numbered R scripts, executed in order.
-
-## Data and outputs
-
-No data or generated results are stored in this repository. Obtain the original data from the published article and SRA BioProject `PRJNA768352`.
+This repository contains analysis code only. Raw sequencing reads are available from NCBI SRA BioProject `PRJNA768352`; supporting data and study details are available with the original article.
 
 ## Scope
 
-The study used 15 stations from Isfjorden, Wijdefjorden, Rijpfjorden, Nordaustlandet, and Edgeøya, with sieved and unsieved sediment fractions. Older DADA2 installation notes, tutorial fragments, LULU examples, CCA, and experimental plotting scripts were intentionally excluded from the runnable deposit because the original repository did not provide the required raw-read manifests, trimming parameters, matching lists, or complete inputs.
+The raw-read processing stage used DADA2 followed by LULU curation. Those steps are not included here because the original repository does not provide the corresponding FASTQ manifest, trimming parameters, quality profiles, or LULU match list. This repository therefore focuses on the final curated ASV tables and the downstream analyses presented in the paper.
