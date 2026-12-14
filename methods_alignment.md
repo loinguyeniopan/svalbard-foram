@@ -2,7 +2,7 @@
 
 The code deposit is aligned to the post-curation statistical analyses in Nguyen et al. (2023), DOI: 10.1111/gbi.12530.
 
-| Paper component | Deposit script | Output |
+| Paper component | Deposit R script | Output |
 | --- | --- | --- |
 | Four alpha-diversity indices for sieved and unsieved fractions | `03_alpha_diversity.R` | Alpha-diversity table and figure |
 | Species accumulation using 1,000 random permutations | `04_species_accumulation.R` | Figure S2-style PDF and R objects |

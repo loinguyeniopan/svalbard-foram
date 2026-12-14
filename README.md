@@ -16,7 +16,7 @@ BiocManager::install("mixOmics")
 
 ## Repository layout
 
-- `code/`: numbered R scripts, executed in order.
+- `Rscript/`: numbered R scripts, executed in order.
 
 ## Data and outputs
 
