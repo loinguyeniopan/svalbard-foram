@@ -1,4 +1,4 @@
-source("Rscript/00_functions.R")
+source("r-script/00_functions.R")
 load_packages("mixOmics")
 make_dirs()
 

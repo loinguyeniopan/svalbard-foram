@@ -1,4 +1,4 @@
-source("Rscript/00_functions.R")
+source("r-script/00_functions.R")
 make_dirs()
 
 # The paper analysed sieved and unsieved sediment fractions separately.
