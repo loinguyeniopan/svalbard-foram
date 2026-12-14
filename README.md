@@ -1,6 +1,6 @@
 # Analysis code for the Svalbard study
 
-This repository is a code deposit accompanying Nguyen et al. (2023), *Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard*, **Geobiology** 21, 133–150, https://doi.org/10.1111/gbi.12530. It is not an R package.
+This repository is a code deposit accompanying Nguyen et al. (2023), *Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard*, **Geobiology** 21, 133–150, https://doi.org/10.1111/gbi.12530.
 
 The code reproduces the post-curation analyses reported in the paper: alpha diversity, species accumulation, Bray–Curtis NMDS, PERMANOVA, envfit, and sPLS. The associated raw sequencing reads are available through SRA BioProject `PRJNA768352`; supporting data are provided with the original article.
 
@@ -12,13 +12,6 @@ Use R 4.3 or later. Install dependencies once before running the analysis:
 install.packages(c("vegan", "ggplot2", "ggrepel"))
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
 BiocManager::install("mixOmics")
-```
-
-Run all analyses from the repository root:
-
-```r
-source("code/run_all.R")
-source("code/99_session_info.R")
 ```
 
 ## Repository layout
