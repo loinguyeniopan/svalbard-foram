@@ -1,3 +1,7 @@
+# Purpose: Supporting species-accumulation and diversity exploration.
+# Paper link: Supports Supplementary Figure S2; it is distinct from the Figure 3 rarefaction script.
+# Inputs: abundance.csv and abundance2.csv.
+
 pc = read.csv("abundance2.csv",row.names = 1, header= TRUE)
 com = pc
 

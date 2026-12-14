@@ -1,3 +1,7 @@
+# Purpose: Exploratory canonical correspondence analysis relating community composition to environmental predictors.
+# Paper link: Supporting analysis only; it does not generate a main-paper figure.
+# Input: cca_table.csv.
+
 # install package
 install.packages("vegan") 
 # load package
@@ -26,13 +30,6 @@ head(my.ca$CA$eig/my.ca$CA$tot.chi)
 
 # plot
 plot(my.ca)
-
-# 4x4 PCA plots with different scaling options
-layout(matrix(1:4,2,2,byrow=TRUE))
-plot(my.cca, scaling="none", main="scaling = 0, raw")
-plot(my.cca, scaling="sites", main="scaling = 1, sites")
-plot(my.cca, scaling="species", main="scaling = 2, species (default)")
-plot(my.cca, scaling="symmetric", main="scaling = 3, both")
 
 # 2 panels
 layout(matrix(1:2,1,2))

@@ -1,8 +1,9 @@
-library(vegan)
+# Purpose: Generate the CSS-normalized ASV table used by the downstream NMDS analysis.
+# Paper link: Supporting preprocessing; not a standalone figure script.
+# Input/output: abundance.csv -> ASV_CSS.csv.
+
 library(metagenomeSeq)
 
-install.packages("devtools")
-library("devtools")
 pc <- read.csv("abundance.csv", row.names = 1, header = TRUE)
 OTU_read_count = as.data.frame(pc)
 

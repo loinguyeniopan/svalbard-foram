@@ -1,6 +1,6 @@
-ano = anosim(com, pc$method, distance = "bray", permutations = 99999)
-ano
-
+# Purpose: Supporting bootstrap hierarchical clustering of the community table.
+# Paper link: Supports the community-structure interpretation in Figure 8; not a standalone figure script.
+# Input: abundance2.csv.
 
 library(pvclust)
 

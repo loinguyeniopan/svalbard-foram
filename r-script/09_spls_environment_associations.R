@@ -1,3 +1,6 @@
+# Purpose: Fit sparse PLS models linking foraminiferal ASVs to environmental parameters.
+# Paper link: Figure 9 and Supplementary Table S8.
+# Inputs: sieved.csv, unsieved.csv, env.csv, env2.csv, and annotation tables.
 
 library(mixOmics)
 

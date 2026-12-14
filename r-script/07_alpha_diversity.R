@@ -1,3 +1,7 @@
+# Purpose: Plot observed ASVs, Chao1, Shannon, and Simpson diversity by station and treatment.
+# Paper link: Figure 7.
+# Input: random.csv.
+
 library(vegan)
 library(ggplot2)
 
@@ -55,10 +59,6 @@ p4 <- p4 + theme(axis.text.x = element_text(size=8, face="bold", color="#000000"
 
 p4
 
-grid.arrange(p1, p2, p3, p4, nrow = 3)
-
-require(gridExtra)
-
-plot(p)
+gridExtra::grid.arrange(p1, p2, p3, p4, nrow = 3)
 
 head(pc)

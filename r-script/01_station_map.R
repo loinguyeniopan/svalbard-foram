@@ -1,3 +1,7 @@
+# Purpose: Plot the Svalbard study-area basemap.
+# Paper link: Figure 1.
+# Input: map data supplied by the maps package.
+
 library (ggplot2)
 library(tidyverse)
 library(maps)

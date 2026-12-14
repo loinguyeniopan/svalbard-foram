@@ -1,3 +1,7 @@
+# Purpose: Supporting chord-diagram visualization of class-by-station composition.
+# Paper link: Supporting or exploratory visualization; it does not generate a main-paper figure.
+# Input: abundance3.csv.
+
 #https://programmersought.com/article/8288843012/
 
 

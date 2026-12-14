@@ -1,3 +1,7 @@
+# Purpose: Create sample-level ASV rarefaction curves for sieved, unsieved, and combined libraries.
+# Paper link: Figure 3.
+# Input: abundance.csv (and, for comparison sections, abundance2.csv).
+
 ## install iNEXT package from CRAN
 install.packages("iNEXT")
 

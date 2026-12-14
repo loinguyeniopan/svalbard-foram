@@ -1,3 +1,7 @@
+# Purpose: Test environmental associations with community composition using envfit, PERMANOVA, ANOSIM, and MRPP.
+# Paper link: Supports Figure 8 and Supplementary Tables S6-S7; it is not a standalone figure script.
+# Input: statest.csv.
+
 library(tidyverse)
 library(broom)
 library(ggplot2)
@@ -13,16 +17,6 @@ com = pc[,20:ncol(pc)]
 
 #turn abundance data frame into a matrix
 m_com = as.matrix(com)
-
-
-#envfit
-env = pc[,11:19]
-
-en = envfit(nmds, env, permutations = 999, na.rm = TRUE)
-en
-
-en_coord_cont = as.data.frame(scores(en, "vectors")) * ordiArrowMul(en)
-en_coord_cat = as.data.frame(scores(en, "factors")) * ordiArrowMul(en)
 
 
 #normalize data
@@ -55,6 +49,14 @@ mrpp(m_com, pc$location, permutations = 999, distance = "bray")
 set.seed(123)
 nmds = metaMDS(m_com, autotransform = F, distance = "bray")
 nmds
+
+#envfit
+env = pc[,11:19]
+en = envfit(nmds, env, permutations = 999, na.rm = TRUE)
+en
+
+en_coord_cont = as.data.frame(scores(en, "vectors")) * ordiArrowMul(en)
+en_coord_cat = as.data.frame(scores(en, "factors")) * ordiArrowMul(en)
 
 plot(nmds)
 

@@ -1,3 +1,7 @@
+# Purpose: Plot read and ASV proportions by foraminiferal class, station, and treatment.
+# Paper link: Figure 4.
+# Input: random2.csv.
+
 library(vegan)
 library(ggplot2)
 
@@ -36,4 +40,4 @@ p2 <- p2 + theme(strip.background = element_blank(),
 p2 
 
 
-grid.arrange(p1, p2, nrow = 2)
+gridExtra::grid.arrange(p1, p2, nrow = 2)

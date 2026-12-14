@@ -1,3 +1,7 @@
+# Purpose: Supporting phylogenetic-tree and annotation visualization.
+# Paper link: Supporting or exploratory visualization; it does not generate a main-paper figure.
+# Inputs: 790_al.fasta.treefile and annotation tables referenced below.
+
 #install
 install.packages("ggimage")
 install.packages("ggtree")

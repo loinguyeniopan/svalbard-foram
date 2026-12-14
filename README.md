@@ -23,8 +23,16 @@ The `r-script/` directory contains the original analysis and plotting scripts. S
 - `04_taxonomic_class_composition.R` — Figure 4, taxonomic class composition.
 - `07_alpha_diversity.R` — Figure 7, alpha-diversity comparison.
 - `08_nmds_ordination.R` — Figure 8, NMDS ordination.
+- `09_spls_environment_associations.R` — Figure 9, sPLS environmental associations.
 
-All `00_` scripts are supporting, preprocessing, supplementary, or exploratory analyses. Their original author names and structure have been retained.
+The `00_` scripts are supporting analyses, and each begins with a short note describing its purpose, paper link, and input files:
+
+- `00_css_normalization.R` — prepares the CSS-normalized ASV table used for NMDS.
+- `00_environmental_association_tests.R` — environmental association tests supporting Figure 8 and Tables S6-S7.
+- `00_species_accumulation_support.R` — species-accumulation analysis supporting Figure S2.
+- `00_bootstrap_clustering.R` — bootstrap hierarchical clustering supporting Figure 8 interpretation.
+- `00_taxonomic_order_comparison.R` — order-level taxonomic comparison.
+- `00_canonical_correspondence_analysis.R`, `00_canonical_correlation_analysis.R`, `00_chord_diagram_support.R`, and `00_phylogenetic_tree_support.R` — retained exploratory or supporting visualizations not presented as main-paper figures.
 
 ## Requirements
 

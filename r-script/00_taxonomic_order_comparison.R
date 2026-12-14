@@ -1,3 +1,7 @@
+# Purpose: Supporting comparison of order-level taxonomic composition between ASV and read tables.
+# Paper link: Supporting or exploratory visualization; it does not generate a main-paper figure.
+# Inputs: asvread.csv and rawcount.csv.
+
 library(ggplot2)
 library(devtools)
 library(cowplot)
@@ -34,7 +38,7 @@ p1
 
 p2<-ggplot(data=pc2, aes(x=read, y=station, fill=order)) +
   geom_bar(stat="identity") +
-  scale_fill_manual(values=c25)+
+  scale_fill_manual(values=c31)+
   scale_x_reverse ()+ # change the x axis label position
   theme_minimal()
 p2 <- p2 + scale_y_discrete(limits=c( "EDG3", "EDG2", "EDG1", "NAL7", "NAL6","NAL5", "NAL4", "RIJ4", "RIJ3", "RIJ2", "RIJ1", "WIJ3", "WIJ2", "WIJ1", "IS3", "IS2", "IS1", "BALS", "HJEL", "RAU"))

@@ -1,3 +1,7 @@
+# Purpose: Exploratory canonical-correlation analysis of environmental variables and foraminiferal classes.
+# Paper link: Supporting analysis only; it does not generate a main-paper figure.
+# Input: cca.csv.
+
 library(tidyverse)
 theme_set(theme_bw(16))
 
