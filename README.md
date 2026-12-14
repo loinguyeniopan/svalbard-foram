@@ -16,7 +16,15 @@ The scripts retain the original author workflow and cover the downstream analyse
 
 ## Repository contents
 
-The `r-script/` directory contains the original analysis and plotting scripts. They are organized by analysis task rather than as a single automated pipeline.
+The `r-script/` directory contains the original analysis and plotting scripts. Scripts that correspond directly to main-paper figures use the figure number:
+
+- `01_station_map.R` — Figure 1, sampling-station map.
+- `03_rarefaction_curves.R` — Figure 3, rarefaction curves.
+- `04_taxonomic_class_composition.R` — Figure 4, taxonomic class composition.
+- `07_alpha_diversity.R` — Figure 7, alpha-diversity comparison.
+- `08_nmds_ordination.R` — Figure 8, NMDS ordination.
+
+All `00_` scripts are supporting, preprocessing, supplementary, or exploratory analyses. Their original author names and structure have been retained.
 
 ## Requirements
 
