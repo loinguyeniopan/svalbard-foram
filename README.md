@@ -20,7 +20,7 @@ BiocManager::install("mixOmics")
 
 ## Data and outputs
 
-No data or generated results are stored in this repository. Obtain the original data from the published article and SRA BioProject `PRJNA768352`. Before running the scripts, create `data/raw/` locally and place the required input tables there. The scripts generate `data/processed/` and `results/` locally; these are intentionally excluded from the repository.
+No data or generated results are stored in this repository. Obtain the original data from the published article and SRA BioProject `PRJNA768352`.
 
 ## Scope
 
