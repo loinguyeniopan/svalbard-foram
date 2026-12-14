@@ -1,4 +1,4 @@
-# Analysis code for the Svalbard study
+# Analysis r-script for the Svalbard study
 
 This repository is a code deposit accompanying Nguyen et al. (2023), *Metabarcoding reveals high diversity of benthic foraminifera linked to water masses circulation at coastal Svalbard*, **Geobiology** 21, 133–150, https://doi.org/10.1111/gbi.12530.
 
